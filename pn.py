@@ -14,18 +14,18 @@ st.write("Saisis les valeurs ci-dessous pour vérifier si toutes les conditions 
 col1, col2, col3 = st.columns(3)
 
 with col1:
-    vari = st.number_input("Vari (%)", value=6.0, step=0.5, format="%.2f")
-    var_1 = st.number_input("var-1 (%)", value=2.0, step=0.5, format="%.2f")
-    var_2 = st.number_input("var-2 (%)", value=0.0, step=0.5, format="%.2f")
+    vari = st.number_input("Vari(> 5 et < 9)", value=6.0, step=0.5, format="%.2f")
+    var_1 = st.number_input("var-1(> -3 et < 13)", value=2.0, step=0.5, format="%.2f")
+    var_2 = st.number_input("var-2(> -5 et < 4)", value=0.0, step=0.5, format="%.2f")
 
 with col2:
-    var_3 = st.number_input("var-3 (%)", value=0.0, step=0.5, format="%.2f")
-    var_4 = st.number_input("var-4 (%)", value=1.0, step=0.5, format="%.2f")
-    w = st.number_input("W (%)", value=10.0, step=0.5, format="%.2f")
+    var_3 = st.number_input("var-3(> -8 et < 4)", value=0.0, step=0.5, format="%.2f")
+    var_4 = st.number_input("var-4(> -6 et < 7)", value=1.0, step=0.5, format="%.2f")
+    w = st.number_input("W(> 6 et < 15)", value=10.0, step=0.5, format="%.2f")
 
 with col3:
-    m = st.number_input("M (%)", value=45.0, step=0.5, format="%.2f")
-    m3 = st.number_input("3M (%)", value=20.0, step=0.5, format="%.2f")
+    m = st.number_input("M(> 17 et < 54)", value=45.0, step=0.5, format="%.2f")
+    m3 = st.number_input("3M(> 10 et < 55)", value=20.0, step=0.5, format="%.2f")
 
 # 2. Vérification des conditions
 conditions = {
@@ -45,9 +45,9 @@ st.divider()
 
 # 3. Affichage principal OK / NO
 if all_ok:
-    st.success("✓ OK — TOUTES LES CONDITIONS SONT VALIDÉES")
+    st.success("✓ OK ")
 else:
-    st.error("✕ NO — CONDITIONS NON RESPECTÉES")
+    st.error("✕ NO ")
 
 # 4. Détail condition par condition
 with st.expander("Voir le détail des conditions"):
